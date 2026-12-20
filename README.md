@@ -215,3 +215,11 @@ Our team produces other curricula! Check out:
 ## Image attributions
 
 You can find all the attributions for the images used in this curriculum where required in the [Attributions](./attributions.md).
+
+---
+
+## 🌐 My Portfolio
+
+Explore my education, technical skills, projects, and open-source contributions.
+
+**[Visit My Portfolio](https://rajnishpathak-sketch.github.io/temporary-portfolio/)**
